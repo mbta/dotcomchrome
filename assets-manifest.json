@@ -231,6 +231,10 @@
     "src": "header.57dc7566f4b18de904f5.js.map",
     "integrity": "sha256-FOHh7N/Lw9wQeUwqaZ69aiJT4QxSIM6ZrzIai1/SWnQ= sha384-/sioSfkRRLIj5OsYVLgs2c1x1tbbYAc/E0K6so/iw5ZprZQdu5BIJ1vrLBEDP78U sha512-1tNBxFXqLA6G3/nRdmC4w8Ns5MOJuOrwNc0OXaLDifs/X6AOIXqP/8FmWSYopSv5UsAikQahYjdAngMw68rOxg=="
   },
+  "images/mbta-logo-t-180.png": {
+    "src": "images/mbta-logo-t-180.png",
+    "integrity": "sha256-g9ccUOa3UYp8besPpA6Add8OqDQstM2pqWsWaUvBPJY= sha384-H6KW3DKEaK4Z98NcUE2RPQMI1cIIy50F5R59Po63mEDftjPnaiAobTL7T26BQ/Yf sha512-cAFcN3x5Tmm08hu4xYSPTJxctdTpSErCnEzD4blAefLBtDsQcECq41TqqBXlsNHS3jX1cYP06Qb/oXZgtd4erA=="
+  },
   "images/mbta-logo-t-favicon.png": {
     "src": "images/mbta-logo-t-favicon.png",
     "integrity": "sha256-Q7tHIg85hVGBzzGIbJ1DjIBeeXaVDYEbh6m0evsNi18= sha384-eaZmusmFDNBeI9ADxpyv0WV5oLocnAC+M5CrZPK0/YHDNPGFQBxjHXoMTvAITSKG sha512-DIGTsmrgwYaFFf1bJzKx5Yg8tpU33sNC1mLcfNzpYe/Sf4bTuTvD1Ej87nnytiOgrsB3/QTZATBUBY8hdanAIw=="
@@ -245,7 +249,7 @@
   },
   "styles.b58b490cf433f58183f3.css.map": {
     "src": "styles.b58b490cf433f58183f3.css.map",
-    "integrity": "sha256-3cOREg7oBYhLwrs7e80gjnhGaS6INZyky4gJ1E5PWV8= sha384-ilE5/7/s9my890SXkc2F4f0Uhoct94NSnJ8/qPc+eAYoE9IhN0Y2U0rRoywz/GIh sha512-CulZdN2+mF8EzM1cFOUQv7/eFe2EjF3MAvKZtNSkzGntl5RU3di5RHVs7avTQZ06d5UdoGpUdz7W+IRCka087A=="
+    "integrity": "sha256-FxX18YP7IgFQbtuWYwqS/Zrr2aPPmSgE9gcDTPANBRY= sha384-OqbpjG3A+7AO52ggfbHkypCqSBfWKXkyID4vCOnjnq4tehXXrt2zuNVQ9kFNidGu sha512-S9rCfCtKvZFN+Fvaz33aJiYD7J010BVWBJ31LVf8VIANgZ+dae8FmYjIvB8sClvpKkK4Sw7G2/hmGrPt6k6eCQ=="
   },
   "styles.b58b490cf433f58183f3.min.css": {
     "src": "styles.b58b490cf433f58183f3.min.css",
@@ -253,6 +257,6 @@
   },
   "styles.b58b490cf433f58183f3.min.css.map": {
     "src": "styles.b58b490cf433f58183f3.min.css.map",
-    "integrity": "sha256-qeXVTxeiQ2cyoNH4jC6J7ETZIQs0Jp0wX8hMmn8myxI= sha384-6Oz8WnChzcb7ztXi4uIBi4HoM7Ppy65Tv238BcjfcGM9PLyKEKmM9wh+IwNwgJqg sha512-S0xqP/Nh1C0AEjuUA3Qt9Z9YZ3+YZuICwRH8V36IggzXZ7pYi7IplGKwWJxVhEOwxC9Q90I9HT/5ywMvQ3Mb6Q=="
+    "integrity": "sha256-nefWhvEwedNw1e6OBJobkrcoNIl4EU+xrI895Uf4Ues= sha384-EWJ1SOmIcTmgiSfeWWGrvdNOjjE4DmRtL/Uh+ohqsAk0JY6rG2hm55xX0zbX0E5z sha512-7u9GBKxZIDK6zzuZto1P+8UOi3lEX9dZiDMAfyu5QEsp62moVVuTt7T0b5w8f0Wpj9U4SK9koEWzFbeDErPnEA=="
   }
 }
